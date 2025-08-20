@@ -1,0 +1,136 @@
+
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SharePion</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #000;
+      color: white;
+      height: 100px; /* Taller to fit bigger logo */
+    }
+    .logo img {
+      height: 80px; /* Bigger logo size */
+    }
+    .icons {
+      display: flex;
+      gap: 10px;
+    }
+    .icons button {
+      background: white;
+      border: none;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .search-bar {
+      padding: 10px;
+      background: white;
+      margin: 10px auto;
+      display: flex;
+      max-width: 600px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-bar input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 15px;
+      padding: 15px;
+    }
+    .category {
+      background: white;
+      border-radius: 10px;
+      text-align: center;
+      padding: 20px 10px;
+      cursor: pointer;
+      animation: glow 1.5s infinite;
+      transition: transform 0.2s ease;
+    }
+    .category:hover {
+      transform: scale(1.05);
+    }
+    @keyframes glow {
+      0%, 100% {
+        box-shadow: 0 0 5px #4a90e2;
+      }
+      50% {
+        box-shadow: 0 0 20px #4a90e2;
+      }
+    }
+    .category-icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    .visit-count {
+      margin-top: 8px;
+      font-weight: bold;
+      color: #4a90e2;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="sharepion-logo.png" alt="SharePion Logo">
+    </div>
+    <div class="icons">
+      <button>+</button>
+      <button>=</button>
+    </div>
+  </header>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+  </div>
+
+  <section class="categories">
+    <div class="category">
+      <div class="category-icon">🔧</div>
+      <div>Mechanics</div>
+      <div class="visit-count">45%</div>
+    </div>
+    <div class="category">
+      <div class="category-icon">👕</div>
+      <div>Clothes Buyers</div>
+      <div class="visit-count">32%</div>
+    </div>
+    <div class="category">
+      <div class="category-icon">🏠</div>
+      <div>Home Repair</div>
+      <div class="visit-count">18%</div>
+    </div>
+    <div class="category">
+      <div class="category-icon">📦</div>
+      <div>Logistics</div>
+      <div class="visit-count">27%</div>
+    </div>
+  </section>
+
+</body>
+</html>
